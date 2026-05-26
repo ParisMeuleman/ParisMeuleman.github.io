@@ -112,5 +112,11 @@
     "version": 69,
     "file": "cards_cache_data_v69.json",
     "date": "2026-05-26 13:03"
+  },
+  {
+    "type": "units",
+    "version": 71,
+    "file": "units_cache_data_v71.json",
+    "date": "2026-05-26 18:51"
   }
 ]
