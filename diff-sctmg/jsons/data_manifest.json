@@ -100,5 +100,17 @@
     "version": 48,
     "file": "rules_cache_data_v48.json",
     "date": "2026-05-18 13:18"
+  },
+  {
+    "type": "units",
+    "version": 67,
+    "file": "units_cache_data_v67.json",
+    "date": "2026-05-26 13:03"
+  },
+  {
+    "type": "cards",
+    "version": 69,
+    "file": "cards_cache_data_v69.json",
+    "date": "2026-05-26 13:03"
   }
 ]

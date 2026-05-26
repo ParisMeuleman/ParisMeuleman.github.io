@@ -1,0 +1,2845 @@
+[
+  {
+    "id": "adept",
+    "large": {
+      "models": 0,
+      "supply": 0,
+      "cost": 0
+    },
+    "upgrades": [
+      {
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "All Weapons of Friendly Units targeting an Enemy Unit Within 4\" of this Unit’s Shade token gain PRECISION (1).",
+        "costL": 0,
+        "name": "Psionic Presence",
+        "phase": "Any Phase"
+      },
+      {
+        "description": "Set a Shade token Wholly Within 12\" of any model in this Unit. At the End of the Round, the controlling player may set all models of this Unit in Coherency, treating the Shade token as the Leading Model. The Shade token has DISPLACEMENT.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "phase": "Movement Phase",
+        "name": "Psionic Transfer",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: 8 | TARGET: All | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: Light (D3+1)\n\nANTI-EVADE (1)",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "name": "Glaive Cannon",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "description": "This Unit's Glaive Cannon gains BUFF RoA (1).",
+        "costL": 20,
+        "name": "Resonating Glaives",
+        "phase": "Assault Phase"
+      },
+      {
+        "costL": 10,
+        "name": "Guidance",
+        "phase": "Assault Phase",
+        "costS": 10,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "This Unit's Glaive Cannon Ranged weapon gains ANTI-EVADE (2)."
+      },
+      {
+        "costL": 20,
+        "phase": "Combat Phase",
+        "name": "Glaive Strike",
+        "costS": 20,
+        "activation": "",
+        "linkedTo": "Strike",
+        "description": "RANGE: E | TARGET: Ground | RoA: 1 | HIT: 4+ | DMG: 1\nSURGE: Light (D3)\n\nPIERCE Light (2)"
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 1 | HIT: 4+ | DMG: 1\nSURGE: -",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "phase": "Combat Phase",
+        "name": "Strike",
+        "costL": 0
+      }
+    ],
+    "keywords": "",
+    "squadProfile": [
+      {
+        "modelCount": "1 - 2",
+        "supply": 0,
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "modelCount": "3 - 4",
+        "supply": 1
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "unitType": "Core",
+    "faction": "Protoss",
+    "name": "Adept",
+    "tags": "Biological, Light, Ground",
+    "small": {
+      "cost": 150,
+      "supply": 1,
+      "models": 4
+    },
+    "combatRange": "3",
+    "stats": {
+      "shield": "2",
+      "size": "2",
+      "speed": "5/8",
+      "hp": "3",
+      "armor": "5+",
+      "evade": "5+"
+    }
+  },
+  {
+    "id": "artanis",
+    "large": {
+      "cost": 0,
+      "supply": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "Treat this Unit’s Supply characteristic as increased by 1 for Controlling and Contesting Mission Markers, completing objectives, and resolving Disengage checks.",
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Commander"
+      },
+      {
+        "costL": 0,
+        "phase": "Movement Phase",
+        "name": "Phase Prism",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "When Artanis is nominated to deploy from Reserves, it may resolve the PLACE (0) effect from another Friendly Unit. That Friendly Unit is removed from the battlefield and returned to Reserves. Artanis' Activation ends."
+      },
+      {
+        "costS": 0,
+        "activation": "<Reaction>\n(1 Psionic Energy)",
+        "linkedTo": "",
+        "description": "When another Friendly Unit Within 8\" is declared as the target of a Ranged Attack and this Unit is a valid target, redirect the attack to this Unit. This Unit is eligible to make an Evade Roll against the redirected attack. This Special Ability remains active until the End of the current Activation.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Hierarch’s Stand"
+      },
+      {
+        "description": "After this Unit resolves a successful Charge action, it may declare a second Charge action against a different Enemy Unit, ignoring the restriction on Charging while Engaged. The Devastating Charge ability does not trigger a second time.",
+        "linkedTo": "",
+        "activation": "<Reaction>\n(1 Psionic Energy)",
+        "costS": 0,
+        "phase": "Assault Phase",
+        "name": "Lightning Dash",
+        "costL": 0
+      },
+      {
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (6) 4+ effect.",
+        "costL": 0,
+        "name": "Devastating Charge",
+        "phase": "Assault Phase"
+      },
+      {
+        "phase": "Combat Phase",
+        "name": "Twilight Blades Strike",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 2+ | DMG: 3\nSURGE: Armoured (D3)",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 6 | HIT: 2+ | DMG: 1\nSURGE: Light (D3+1)",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "phase": "Combat Phase",
+        "name": "Twilight Blades Sweep",
+        "costL": 0
+      }
+    ],
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "-"
+      },
+      {
+        "tier": 2,
+        "supply": 1,
+        "modelCount": "1 - 1"
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "name": "Artanis",
+    "unitType": "Hero",
+    "faction": "Protoss",
+    "tags": "Biological, Psionic, Ground, Unique",
+    "combatRange": "1",
+    "small": {
+      "cost": 250,
+      "supply": 1,
+      "models": 1
+    },
+    "stats": {
+      "shield": "4",
+      "speed": "7",
+      "hp": "8",
+      "size": "2",
+      "armor": "4+",
+      "evade": "5+"
+    }
+  },
+  {
+    "id": "corpser__roach_",
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "modelCount": "1 - 1",
+        "supply": 0
+      },
+      {
+        "supply": 1,
+        "modelCount": "2 - 3",
+        "tier": 2
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ],
+    "large": {
+      "cost": 0,
+      "supply": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "linkedTo": "",
+        "activation": "<Active>\n(2 Biomass)",
+        "costS": 0,
+        "description": "If this Unit is Unengaged, it gains or loses the Burrowed Status.",
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Burrow"
+      },
+      {
+        "description": "While this Unit has the Burrowed Status, it may perform the Move and Run actions without losing that Status. It may also move through other Units’ bases.",
+        "costS": 10,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "name": "Tunneling Claws",
+        "phase": "Any Phase",
+        "costL": 10
+      },
+      {
+        "description": "Once per Game. Resolve the SUMMON (Roachling) effect.",
+        "activation": "<Active>\n(2 Biomass)",
+        "costS": 0,
+        "linkedTo": "",
+        "name": "Roachling Infestation",
+        "phase": "Movement Phase",
+        "costL": 0
+      },
+      {
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "costL": 20,
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends.",
+        "activation": "<Passive>",
+        "costS": 20,
+        "linkedTo": ""
+      },
+      {
+        "costL": 20,
+        "name": "Glial Reconstitution",
+        "phase": "Movement Phase",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Active>\n(1 Biomass)",
+        "description": "This Unit gains BUFF SPEED (1), or BUFF SPEED (2) if the Unit is ON CREEP."
+      },
+      {
+        "name": "Acid Saliva",
+        "phase": "Assault Phase",
+        "costL": 0,
+        "description": "RANGE: 8 | TARGET: Ground | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: -",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0
+      },
+      {
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "When this Unit becomes Activated, if it has the Burrowed Status, resolve the HEAL (2) effect.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Regeneration"
+      },
+      {
+        "costL": 10,
+        "name": "Hydriodic Bile",
+        "phase": "Assault Phase",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 10,
+        "description": "This Unit's Acid Saliva weapon gains Surge Type: Light, and S Dice: D3+1."
+      },
+      {
+        "name": "Devastating Charge",
+        "phase": "Assault Phase",
+        "costL": 0,
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (3) 4+ effect.",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": ""
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 3 | HIT: 4+ | DMG: 1\nSURGE: Light (D3+1)",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "name": "Claws",
+        "phase": "Combat Phase",
+        "costL": 0
+      }
+    ],
+    "stats": {
+      "armor": "3+",
+      "evade": "5+",
+      "shield": "-",
+      "speed": "4/7",
+      "hp": "4",
+      "size": "2"
+    },
+    "combatRange": "1",
+    "small": {
+      "supply": 1,
+      "cost": 240,
+      "models": 3
+    },
+    "unitType": "Core",
+    "faction": "Zerg",
+    "name": "Corpser (Roach)",
+    "tags": "Armoured, Biological, Ground"
+  },
+  {
+    "id": "goliath",
+    "keywords": "",
+    "squadProfile": [
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "supply": 2,
+        "modelCount": "1 - 1"
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ],
+    "large": {
+      "models": 0,
+      "supply": 0,
+      "cost": 0
+    },
+    "upgrades": [
+      {
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 20,
+        "description": "This Unit’s Autocannon and Underbelly Machine Gun weapons gain PRECISION (1).",
+        "costL": 20,
+        "name": "Ares-Class Targeting System",
+        "phase": "Any Phase"
+      },
+      {
+        "costL": 0,
+        "name": "Target Lock",
+        "phase": "Movement Phase",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Command Point)",
+        "description": "Select one Enemy Unit Within 12\". Whenever a Friendly Goliath Unit targets that enemy with an Autocannon, that weapon gains Surge Type: Light, Armoured, and S Dice: D3+1."
+      },
+      {
+        "costL": 0,
+        "name": "Indomitable",
+        "phase": "Assault Phase",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "While Engaged, this Unit may target and be targeted by Unengaged Enemy Units. In both cases, the defending Unit gains an Evade Roll against those attacks."
+      },
+      {
+        "costL": 0,
+        "name": "Autocannon",
+        "phase": "Assault Phase",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "description": "RANGE: 12 | TARGET: Ground | RoA: 9 | HIT: 4+ | DMG: 1\nSURGE: -\n\nLONG RANGE (18\")"
+      },
+      {
+        "description": "RANGE: 8 | TARGET: Ground | RoA: 6 | HIT: 3+ | DMG: 1\nSURGE: Light (D3)\n\nPINPOINT, SIDEARM",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "name": "Underbelly Machine Gun",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "costL": 0,
+        "name": "Hellfire Missiles",
+        "phase": "Assault Phase",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "description": "RANGE: 16 | TARGET: Flying | RoA: 6 | HIT: 3+ | DMG: 1\nSURGE: Light (D3)\n\nANTI-EVADE (1), SIDEARM"
+      },
+      {
+        "description": "RANGE: 18 | TARGET: Ground | RoA: 6 | HIT: 5+ | DMG: 1\nSURGE: Light (D3)\n\nINDIRECT FIRE, LOCKED IN (6), LONG RANGE (24\"), SIDEARM",
+        "linkedTo": "Hellfire Missiles",
+        "activation": "",
+        "costS": 30,
+        "name": "Scatter Missiles",
+        "phase": "Assault Phase",
+        "costL": 30
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Haywire Missiles",
+        "costL": 40,
+        "description": "RANGE: 12 | TARGET: Ground | RoA: 3 | HIT: 3+ | DMG: 1\nSURGE: Armoured (D3)\n\nPIERCE Armoured (3), SIDEARM",
+        "linkedTo": "Hellfire Missiles",
+        "activation": "",
+        "costS": 40
+      },
+      {
+        "name": "Devastating Charge",
+        "phase": "Assault Phase",
+        "costL": 0,
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (4) 3+ effect.",
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": ""
+      },
+      {
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-",
+        "description": "RANGE: E | TARGET: Ground | RoA: 4 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "costL": 0,
+        "phase": "Combat Phase",
+        "name": "Stomp"
+      }
+    ],
+    "stats": {
+      "hp": "10",
+      "speed": "7",
+      "size": "3",
+      "shield": "-",
+      "evade": "-",
+      "armor": "4+"
+    },
+    "name": "Goliath",
+    "faction": "Terran",
+    "unitType": "Elite",
+    "tags": "Armoured, Mechanical, Ground",
+    "small": {
+      "supply": 2,
+      "cost": 190,
+      "models": 1
+    },
+    "combatRange": "5"
+  },
+  {
+    "id": "hydralisk",
+    "keywords": "",
+    "squadProfile": [
+      {
+        "supply": 1,
+        "modelCount": "1 - 1",
+        "tier": 1
+      },
+      {
+        "supply": 2,
+        "modelCount": "2 - 2",
+        "tier": 2
+      },
+      {
+        "tier": 3,
+        "supply": 3,
+        "modelCount": "3 - 4"
+      }
+    ],
+    "large": {
+      "models": 4,
+      "cost": 260,
+      "supply": 3
+    },
+    "upgrades": [
+      {
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "This Unit’s Horizontal Coherency is 4\".",
+        "costL": 0,
+        "name": "Squadron",
+        "phase": "Any Phase"
+      },
+      {
+        "costL": 40,
+        "phase": "Any Phase",
+        "name": "Ancillary Carapace",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Passive>",
+        "description": "This Unit gains TOUGH (1) on the first Armour Roll of each Activation."
+      },
+      {
+        "description": "If this Unit has Stationary Status, it is eligible to make an Evade Roll against the first Ranged Attack targeting it this Round. If this Unit is ON CREEP, it gains +1 Modifier to this Evade Roll.",
+        "activation": "<Passive>",
+        "costS": 10,
+        "linkedTo": "",
+        "name": "Lurking",
+        "phase": "Any Phase",
+        "costL": 20
+      },
+      {
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends.",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Passive>",
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "costL": 40
+      },
+      {
+        "description": "RANGE: 12 | TARGET: All | RoA: 3 | HIT: 3+ | DMG: 2\nSURGE: Light, Armoured (D3+1)",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "name": "Needle Spines",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "linkedTo": "",
+        "activation": "<Reaction>\n(1 Biomass)",
+        "costS": 0,
+        "description": "When another Friendly Unit Within 10\" is the target of a Ranged Attack, after the attack is fully resolved, this Unit, if Unengaged, may perform a Move action Directly Towards the attacking Unit.",
+        "costL": 0,
+        "name": "Lunge",
+        "phase": "Assault Phase"
+      },
+      {
+        "description": "This Unit's Needle Spines ranged weapon gains LONG RANGE (16\").",
+        "activation": "<Passive>",
+        "costS": 20,
+        "linkedTo": "",
+        "name": "Grooved Spines",
+        "phase": "Assault Phase",
+        "costL": 40
+      },
+      {
+        "costL": 0,
+        "name": "Scythe",
+        "phase": "Combat Phase",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: -"
+      }
+    ],
+    "stats": {
+      "shield": "-",
+      "size": "2",
+      "speed": "4/8",
+      "hp": "4",
+      "armor": "5+",
+      "evade": "5+"
+    },
+    "faction": "Zerg",
+    "unitType": "Elite",
+    "name": "Hydralisk",
+    "tags": "Biological, Light, Ground",
+    "small": {
+      "models": 2,
+      "cost": 140,
+      "supply": 2
+    },
+    "combatRange": "5"
+  },
+  {
+    "id": "jim_raynor",
+    "keywords": "",
+    "squadProfile": [
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 1
+      },
+      {
+        "supply": 1,
+        "modelCount": "1 - 1",
+        "tier": 2
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "large": {
+      "cost": 0,
+      "supply": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "Treat this Unit’s Supply characteristic as increased by 1 for Controlling and Contesting Mission Markers, completing objectives, and resolving Disengage checks.",
+        "costL": 0,
+        "phase": "Any/Passive",
+        "name": "Commander"
+      },
+      {
+        "costL": 0,
+        "name": "Freedom Fighters",
+        "phase": "Any/Passive",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "The Supply Value of all Friendly Units Within 8\" of this Unit cannot be reduced below 1 for Contesting Mission Markers and completing objectives."
+      },
+      {
+        "description": "REPEATABLE. Select another Friendly Biological Unit Within 8\", spend CP and apply one of the following effects:\n\n1 CP: That Unit’s first used weapon gains the CRITICAL HIT (2).\n\n1 CP: That Unit ignores the Disengage penalty for the remainder of the Round.\n\n2 CP: Remove the Activation Marker from that Unit.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(X Command Point)",
+        "phase": "Any/Passive",
+        "name": "Orders",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: 18 | TARGET: All | RoA: 3 | HIT: 3+ | DMG: 1\nSURGE: Armoured (D3)\n\nBULKY, PIERCE Armoured (3)",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "phase": "Any/Passive",
+        "name": "Commando Rifle",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: 12 | TARGET: All | RoA: 6 | HIT: 3+ | DMG: 1\nSURGE: Light (D3+1)\n\nBURST FIRE 8\" (3)",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "Commando Rifle",
+        "phase": "Any/Passive",
+        "name": "C-14 rifle",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: 6 | TARGET: Ground | RoA: 2 | HIT: 3+ | DMG: 2\nSURGE: -\n\nANTI-EVADE (2), SIDEARM, PINPOINT",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "phase": "Any/Passive",
+        "name": "“Justice” Revolver",
+        "costL": 0
+      },
+      {
+        "phase": "Any/Passive",
+        "name": "Bayonet",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: Light (D3)",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-"
+      }
+    ],
+    "stats": {
+      "armor": "4+",
+      "evade": "5+",
+      "shield": "-",
+      "size": "2",
+      "hp": "8",
+      "speed": "7"
+    },
+    "combatRange": "4",
+    "small": {
+      "cost": 250,
+      "supply": 1,
+      "models": 1
+    },
+    "unitType": "Hero",
+    "faction": "Terran",
+    "name": "Jim Raynor",
+    "tags": "Biological, Ground, Unique"
+  },
+  {
+    "id": "kerrigan",
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "modelCount": "-",
+        "supply": 0
+      },
+      {
+        "tier": 2,
+        "modelCount": "1 - 1",
+        "supply": 1
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ],
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "phase": "Any Phase",
+        "name": "Commander",
+        "costL": 0,
+        "description": "Treat this Unit’s Supply characteristic as increased by 1 for Controlling and Contesting Mission Markers, completing objectives, and resolving Disengage checks.",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0
+      },
+      {
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Select one Enemy Unit Within 12\". That Unit counts as Activated in this Phase (set an Activation Marker next to it).",
+        "costL": 0,
+        "name": "Crushing Grip",
+        "phase": "Movement Phase"
+      },
+      {
+        "phase": "Movement Phase",
+        "name": "Mutating Carapace",
+        "costL": 0,
+        "description": "Select one Enemy Unit Within 18\". This Unit is eligible to make an Evade Roll against all attacks made by the selected Enemy Unit, with a +2 Modifier applied to those Evade Rolls.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)"
+      },
+      {
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "description": "RANGE: 8 | TARGET: All | RoA: 5 | HIT: 3+ | DMG: 1\nSURGE: Light, Armoured (D3)",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Energy Blast"
+      },
+      {
+        "description": "If Unengaged, resolve the PLACE (6) effect.",
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)",
+        "linkedTo": "",
+        "phase": "Assault Phase",
+        "name": "Leaping Strike",
+        "costL": 0
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Devastating Charge",
+        "costL": 0,
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (4) 4+ effect.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>"
+      },
+      {
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 6 | HIT: 4+ | DMG: 2\nSURGE: -\n\nCRITICAL HIT (2)",
+        "costL": 0,
+        "phase": "Combat Phase",
+        "name": "Blades"
+      }
+    ],
+    "stats": {
+      "armor": "5+",
+      "evade": "6+",
+      "shield": "-",
+      "size": "2",
+      "speed": "7",
+      "hp": "9"
+    },
+    "name": "Kerrigan",
+    "faction": "Zerg",
+    "unitType": "Hero",
+    "tags": "Biological, Psionic, Ground, Unique",
+    "small": {
+      "models": 1,
+      "cost": 250,
+      "supply": 1
+    },
+    "combatRange": "2"
+  },
+  {
+    "id": "kerrigan_swarm_raptor__zergling_",
+    "faction": "Zerg",
+    "unitType": "Elite",
+    "name": "Kerrigan Swarm Raptor (Zergling)",
+    "tags": "Biological, Light, Ground, Unique",
+    "small": {
+      "cost": 250,
+      "supply": 1,
+      "models": 6
+    },
+    "combatRange": "1",
+    "stats": {
+      "evade": "4+",
+      "armor": "5+",
+      "hp": "2",
+      "speed": "5/9",
+      "size": "1",
+      "shield": "-"
+    },
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "costL": 0,
+        "name": "Squadron",
+        "phase": "Any Phase",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "This Unit’s Horizontal Coherency is 4\"."
+      },
+      {
+        "description": "This Unit can move through IMPASSABLE TERRAIN of Size 4 or less and change elevation without using ACCESS POINTS.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "name": "Raptor Strain",
+        "phase": "Any Phase",
+        "costL": 0
+      },
+      {
+        "costL": 0,
+        "name": "Leap",
+        "phase": "Assault Phase",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)",
+        "description": "When determining Charge Distance for this Unit, add 2 to the Charge Distance."
+      },
+      {
+        "name": "Adrenal Overload",
+        "phase": "Assault Phase",
+        "costL": 0,
+        "description": "This Unit gains a +1 Modifier to all IMPACT Hit Rolls.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)"
+      },
+      {
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Devastating Charge",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (2) 5+ effect."
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: Light, Armoured (D6)\n\nINSTANT",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "name": "Claws",
+        "phase": "Combat Phase",
+        "costL": 0
+      }
+    ],
+    "keywords": "Kerrigan's Swarm",
+    "squadProfile": [
+      {
+        "modelCount": "1 - 3",
+        "supply": 0,
+        "tier": 1
+      },
+      {
+        "supply": 1,
+        "modelCount": "4 - 6",
+        "tier": 2
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ]
+  },
+  {
+    "id": "marauder",
+    "stats": {
+      "evade": "6+",
+      "armor": "4+",
+      "size": "2",
+      "hp": "5",
+      "speed": "4/7",
+      "shield": "-"
+    },
+    "combatRange": "5",
+    "small": {
+      "models": 2,
+      "cost": 150,
+      "supply": 1
+    },
+    "tags": "Armoured, Biological, Ground",
+    "unitType": "Core",
+    "faction": "Terran",
+    "name": "Marauder",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "1 - 1"
+      },
+      {
+        "tier": 2,
+        "supply": 1,
+        "modelCount": "2 - 2"
+      },
+      {
+        "supply": 2,
+        "modelCount": "3 - 4",
+        "tier": 3
+      }
+    ],
+    "keywords": "",
+    "upgrades": [
+      {
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 20,
+        "description": "While this Unit is Within 3\" of a Mission Marker, its Armour characteristic is increased by 1.",
+        "costL": 30,
+        "name": "Veteran of Tarsonis",
+        "phase": "Any Phase"
+      },
+      {
+        "phase": "Any Phase",
+        "name": "Kinetic Foam",
+        "costL": 40,
+        "description": "Increase this Unit's Hit Points characteristic by 1.",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Passive>"
+      },
+      {
+        "costL": 0,
+        "name": "Stimpack",
+        "phase": "Movement Phase",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Command Point)",
+        "description": "This Unit suffers NON-LETHAL DAMAGE (2). This Unit gains BUFF Speed (3). Additionally, its Quad K12 and all Close Combat Weapons gain PRECISION (2)."
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Quad K12",
+        "costL": 0,
+        "description": "RANGE: 12 | TARGET: Ground | RoA: 3 | HIT: 3+ | DMG: 1\nSURGE: Armoured (D3)\n\nPIERCE Armoured (2)",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-"
+      },
+      {
+        "costS": 0,
+        "activation": "<Reaction>\n(1 Command Point)",
+        "linkedTo": "",
+        "description": "When an Enemy declares a Charge against a Friendly Unit Within 8\", that Enemy gains DEBUFF Speed (2).",
+        "costL": 0,
+        "name": "Concussive Shells",
+        "phase": "Assault Phase"
+      },
+      {
+        "description": "This Unit’s Quad K12 weapon gains LONG RANGE (16\").",
+        "activation": "<Passive>",
+        "costS": 20,
+        "linkedTo": "",
+        "name": "Laser Targeting Systems",
+        "phase": "Assault Phase",
+        "costL": 40
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: -",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "name": "Strike",
+        "phase": "Combat Phase",
+        "costL": 0
+      }
+    ],
+    "large": {
+      "models": 4,
+      "cost": 280,
+      "supply": 2
+    }
+  },
+  {
+    "id": "marine",
+    "small": {
+      "models": 6,
+      "cost": 160,
+      "supply": 1
+    },
+    "combatRange": "4",
+    "tags": "Biological, Light, Ground",
+    "unitType": "Core",
+    "faction": "Terran",
+    "name": "Marine",
+    "stats": {
+      "hp": "2",
+      "speed": "4/7",
+      "size": "2",
+      "shield": "-",
+      "evade": "5+",
+      "armor": "5+"
+    },
+    "large": {
+      "models": 9,
+      "cost": 210,
+      "supply": 2
+    },
+    "upgrades": [
+      {
+        "costL": 0,
+        "name": "Stimpack",
+        "phase": "Movement Phase",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Command Point)",
+        "description": "This Unit suffers NON-LETHAL DAMAGE (2). This Unit gains BUFF Speed (3). Additionally, its C-14 Rifle and all Close Combat Weapons gain PRECISION (3)."
+      },
+      {
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Active> (1 Command Point)",
+        "description": "This Unit is always eligible to make an Evade Roll against any Close Combat Attack targeting it and any Damage from an Enemy Special Ability.",
+        "costL": 30,
+        "phase": "Movement Phase",
+        "name": "Combat Shield"
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "C-14 rifle",
+        "costL": 0,
+        "description": "RANGE: 12 | TARGET: All | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: Light (D3)",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": ""
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "AGG-12",
+        "costL": 10,
+        "description": "RANGE: 12 | TARGET: Ground | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: Armoured (D3)\n\nLONG RANGE (18\"), SPECIALIST",
+        "activation": "",
+        "costS": 10,
+        "linkedTo": "C-14 Rifle"
+      },
+      {
+        "description": "RANGE: 12 | TARGET: Ground | RoA: 4 | HIT: 3+ | DMG: 1\nSURGE: -\n\nINDIRECT FIRE, LONG RANGE (18\"), SIDEARM, SPECIALIST",
+        "activation": "",
+        "costS": 40,
+        "linkedTo": "-",
+        "name": "Rocket Launcher",
+        "phase": "Assault Phase",
+        "costL": 40
+      },
+      {
+        "costL": 20,
+        "name": "Slugthrower",
+        "phase": "Assault Phase",
+        "linkedTo": "",
+        "costS": 10,
+        "activation": "<Passive>",
+        "description": "When this Unit makes a Ranged Attack with a C-14 Rifle and the target is Within 8\", that weapon gains ANTI-EVADE (1)."
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 10,
+        "linkedTo": "",
+        "description": "When this Unit makes a Ranged Attack with a C-14 Rifle and the target is Within 8\", that weapon’s S Dice is replaced by D6.",
+        "costL": 10,
+        "name": "Grenades - Frag",
+        "phase": "Assault Phase"
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 1 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "name": "Strike",
+        "phase": "Combat Phase",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "linkedTo": "Strike",
+        "activation": "",
+        "costS": 20,
+        "phase": "Combat Phase",
+        "name": "Bayonet",
+        "costL": 30
+      }
+    ],
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "1 - 3"
+      },
+      {
+        "supply": 1,
+        "modelCount": "4 - 6",
+        "tier": 2
+      },
+      {
+        "supply": 2,
+        "modelCount": "7 - 9",
+        "tier": 3
+      }
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "medic",
+    "large": {
+      "supply": 0,
+      "cost": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Life Support",
+        "activation": "<Reaction>\n(1 Command Point)",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Use when another Friendly Biological Unit suffers Damage Within 4\". Reduce the Total Damage before allocation by 1 for each model in this Unit that is Within 4\" of the damaged Unit."
+      },
+      {
+        "costL": 60,
+        "phase": "Any Phase",
+        "name": "Advanced Medic Facilities",
+        "activation": "<Passive>",
+        "costS": 60,
+        "linkedTo": "",
+        "description": "This Unit’s Supply Value counts as 0 when calculating the Supply Pool."
+      },
+      {
+        "name": "Restoration",
+        "phase": "Any Phase",
+        "costL": 0,
+        "description": "Use when a Friendly Unit Within 4\" receives a DEBUFF. Remove all DEBUFFS from it.",
+        "costS": 0,
+        "activation": "<Reaction>\n(1 Command Point)",
+        "linkedTo": ""
+      },
+      {
+        "description": "Increase the Optical Flare special ability's Range to 16\".",
+        "activation": "<Passive>",
+        "costS": 20,
+        "linkedTo": "",
+        "name": "A-13 Flash Grenade Launcher",
+        "phase": "Any Phase",
+        "costL": 20
+      },
+      {
+        "description": "When this Unit resolves a Life Support or Medpack ability, treat it as having 1 additional model Within Range for calculating that ability's effects.",
+        "activation": "<Passive>",
+        "costS": 30,
+        "linkedTo": "",
+        "name": "Stabilizer Medpacks",
+        "phase": "Any Phase",
+        "costL": 30
+      },
+      {
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Command Point)",
+        "description": "Select another Friendly Biological Unit Within 4\". Resolve the HEAL (X) effect for the targeted Unit, where X is the number of models in this Unit that are Within 4\" of the target Unit.",
+        "costL": 0,
+        "name": "Medpack",
+        "phase": "Movement Phase"
+      },
+      {
+        "costL": 0,
+        "phase": "Movement Phase",
+        "name": "Optical Flare",
+        "linkedTo": "",
+        "activation": "<Active>\n(2 Command Point)",
+        "costS": 0,
+        "description": "Select one Enemy Unit Within 12\". Until the End of the Round, apply DEBUFF Range (4) to that Unit’s Ranged Weapons. That Unit cannot benefit from LONG RANGE."
+      },
+      {
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "description": "RANGE: E | TARGET: Ground | RoA: 1 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "costL": 0,
+        "phase": "Combat Phase",
+        "name": "Strike"
+      }
+    ],
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "1 - 1"
+      },
+      {
+        "tier": 2,
+        "supply": 1,
+        "modelCount": "2 - 3"
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "name": "Medic",
+    "faction": "Terran",
+    "unitType": "Support",
+    "tags": "Biological, Light, Ground",
+    "small": {
+      "supply": 1,
+      "cost": 110,
+      "models": 3
+    },
+    "combatRange": "-",
+    "stats": {
+      "evade": "5+",
+      "armor": "5+",
+      "size": "2",
+      "hp": "2",
+      "speed": "4/7",
+      "shield": "-"
+    }
+  },
+  {
+    "id": "omega_worm",
+    "stats": {
+      "hp": "10",
+      "speed": "-",
+      "size": "3",
+      "shield": "-",
+      "evade": "-",
+      "armor": "5+"
+    },
+    "tags": "Armoured, Biological, Ground",
+    "unitType": "Other",
+    "faction": "Zerg",
+    "name": "Omega Worm",
+    "combatRange": "-",
+    "small": {
+      "models": 1,
+      "cost": 0,
+      "supply": 0
+    },
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "-"
+      },
+      {
+        "tier": 2,
+        "modelCount": "1 - 1",
+        "supply": 0
+      },
+      {
+        "tier": 3,
+        "modelCount": "-",
+        "supply": 0
+      }
+    ],
+    "keywords": "Kerrigan's Swarm",
+    "upgrades": [
+      {
+        "costL": 0,
+        "name": "Detection",
+        "phase": "Any Phase",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "While Enemy Units are Within 6\" of this Unit, they lose HIDDEN Status."
+      },
+      {
+        "name": "Source of Creep",
+        "phase": "Any Phase",
+        "costL": 0,
+        "description": "A Friendly or Enemy Ground Zerg Unit Within 6\" of this Unit, counts as being ON CREEP.",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": ""
+      },
+      {
+        "costL": 0,
+        "name": "Structure",
+        "phase": "Any Phase",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "This Unit cannot be Activated in any Phase and cannot perform actions. Additionally, its Current Supply Value is treated as 0, and it can never Control or Contest Mission Markers, ignoring the standard Zero Supply Exception. This Unit cannot be a target of an ability, unless stated otherwise."
+      },
+      {
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Omega Network",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "The base of the Omega Worm counts as an Entry Edge. Each Round, Friendly Units with a combined Supply cost of 2 or less may be Deployed via this Entry Edge.\n\nIf a Friendly Leading model finishes a Move, Disengage, or Run action in base-to-base contact with the Omega Worm, the controlling player may remove that Unit from the battlefield and return it to Reserves."
+      }
+    ],
+    "large": {
+      "models": 0,
+      "supply": 0,
+      "cost": 0
+    }
+  },
+  {
+    "id": "point_defense_drone",
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "When another Friendly Unit Within 4\" is targeted by a Ranged Attack without the INSTANT keyword, remove up to 2 dice from the Attack Pool. Then remove this Unit from the battlefield.",
+        "costL": 0,
+        "name": "Point Defense Laser",
+        "phase": "Any Phase"
+      },
+      {
+        "description": "This model has DISPLACEMENT.",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "phase": "Any Phase",
+        "name": "Gliding",
+        "costL": 0
+      },
+      {
+        "description": "This Unit cannot be Activated in any Phase and cannot perform actions. Additionally, its Current Supply Value is treated as 0, and it can never Control or Contest Mission Markers, ignoring the standard Zero Supply Exception. This Unit cannot be a target of an ability, unless stated otherwise.",
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "phase": "Any Phase",
+        "name": "Structure",
+        "costL": 0
+      }
+    ],
+    "squadProfile": [
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "modelCount": "1 - 1",
+        "supply": 0
+      },
+      {
+        "modelCount": "-",
+        "supply": 0,
+        "tier": 3
+      }
+    ],
+    "keywords": "Raynor's Raiders",
+    "small": {
+      "models": 1,
+      "supply": 0,
+      "cost": 0
+    },
+    "combatRange": "-",
+    "tags": "Armoured, Flying, Mechanical",
+    "name": "Point Defense Drone",
+    "faction": "Terran",
+    "unitType": "Other",
+    "stats": {
+      "shield": "-",
+      "size": "-",
+      "speed": "-",
+      "hp": "3",
+      "armor": "6+",
+      "evade": "6+"
+    }
+  },
+  {
+    "id": "praetor_guard__zealot_",
+    "combatRange": "1",
+    "small": {
+      "cost": 280,
+      "supply": 2,
+      "models": 3
+    },
+    "unitType": "Elite",
+    "faction": "Protoss",
+    "name": "Praetor Guard (Zealot)",
+    "tags": "Biological, Light, Ground, Unique",
+    "stats": {
+      "armor": "5+",
+      "evade": "5+",
+      "shield": "3",
+      "hp": "4",
+      "speed": "4/7",
+      "size": "2"
+    },
+    "large": {
+      "cost": 0,
+      "supply": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "description": "This Unit gains TOUGH (2) on the first Armour Roll each Round.",
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "name": "Shield Overcharge",
+        "phase": "Any Phase",
+        "costL": 0
+      },
+      {
+        "name": "Leg Enhancements",
+        "phase": "Movement Phase",
+        "costL": 0,
+        "description": "This Unit performs a 2\" Move action. This does not count towards its action limit.",
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "costS": 0,
+        "linkedTo": ""
+      },
+      {
+        "description": "When determining Charge Distance for this Unit, roll 2D6 instead of D6 and use the higher result to add to the Unit’s Speed characteristic.",
+        "linkedTo": "",
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "costS": 0,
+        "phase": "Assault Phase",
+        "name": "Charge",
+        "costL": 0
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (3) 4+ effect.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Devastating Charge"
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 4 | HIT: 3+ | DMG: 1\nSURGE: Light (D3)",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "phase": "Combat Phase",
+        "name": "Psi Blades",
+        "costL": 0
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "When this Unit makes a Close Combat Attack, and the target is Size 3 or larger, the weapon’s Damage characteristic is treated as 2.",
+        "costL": 0,
+        "phase": "Combat Phase",
+        "name": "Titan Killers"
+      },
+      {
+        "costL": 0,
+        "name": "Precognition",
+        "phase": "Combat Phase",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "This Unit is eligible to make an Evade roll against all attacks targeting it."
+      }
+    ],
+    "keywords": "Khalai",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "modelCount": "1 - 1",
+        "supply": 1
+      },
+      {
+        "tier": 2,
+        "modelCount": "2 - 3",
+        "supply": 2
+      },
+      {
+        "tier": 3,
+        "modelCount": "-",
+        "supply": 0
+      }
+    ]
+  },
+  {
+    "id": "pylon",
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "This Unit cannot be Activated in any Phase and cannot perform actions. Additionally, its Current Supply Value is treated as 0, and it can never Control or Contest Mission Markers, ignoring the standard Zero Supply Exception. This Unit cannot be a target of an ability, unless stated otherwise.",
+        "costL": 0,
+        "name": "Structure",
+        "phase": "Any Phase"
+      },
+      {
+        "description": "Once per Round, when a Friendly Unit Within 4\" of this Pylon uses a Special Ability that costs Psionic Energy, that ability’s PE cost is reduced by 1.",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "name": "Khalai Ingenuity",
+        "phase": "Any Phase",
+        "costL": 0
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Once per Round, the controlling player may deploy a Ground Unit from Reserves using this Pylon base as the Entry Edge. This Unit's Activation ends.",
+        "costL": 0,
+        "phase": "Movement Phase",
+        "name": "Warp Conduit"
+      }
+    ],
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "-"
+      },
+      {
+        "supply": 0,
+        "modelCount": "1 - 1",
+        "tier": 2
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "keywords": "Khalai",
+    "tags": "Armored, Ground",
+    "name": "Pylon",
+    "faction": "Protoss",
+    "unitType": "Other",
+    "small": {
+      "models": 1,
+      "supply": 0,
+      "cost": 0
+    },
+    "combatRange": "-",
+    "stats": {
+      "armor": "5+",
+      "evade": "-",
+      "shield": "2",
+      "size": "3",
+      "hp": "8",
+      "speed": "-"
+    }
+  },
+  {
+    "id": "queen",
+    "tags": "Armoured, Biological, Psionic, Ground",
+    "unitType": "Support",
+    "faction": "Zerg",
+    "name": "Queen",
+    "combatRange": "2",
+    "small": {
+      "supply": 1,
+      "cost": 150,
+      "models": 1
+    },
+    "stats": {
+      "evade": "-",
+      "armor": "4+",
+      "hp": "9",
+      "speed": "4",
+      "size": "3",
+      "shield": "-"
+    },
+    "upgrades": [
+      {
+        "phase": "Any Phase",
+        "name": "Spawn Creep Tumor",
+        "costL": 0,
+        "description": "Set a Creep Tumor token in base-to-base contact with this Unit.",
+        "linkedTo": "",
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 0
+      },
+      {
+        "description": "Use when another Friendly Biological Unit (including a Structure) suffers Damage Within 4\". Reduce the Total Damage before allocation by 2.",
+        "activation": "<Reaction>\n(1 Biomass)",
+        "costS": 0,
+        "linkedTo": "",
+        "phase": "Any Phase",
+        "name": "Transfusion",
+        "costL": 0
+      },
+      {
+        "costS": 0,
+        "activation": "<Reaction>\n(1 Biomass)",
+        "linkedTo": "",
+        "description": "Use when a Friendly Unit Within 4\" receives a DEBUFF. Remove all DEBUFFS from it.",
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Restoration"
+      },
+      {
+        "costL": 0,
+        "name": "Psionic Link",
+        "phase": "Any Phase",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "Once per Round, if there are at least 7 Friendly models Within 6\" of this Unit, it may resolve its Special Ability with the BM cost reduced by 1."
+      },
+      {
+        "phase": "Any Phase",
+        "name": "Creep Speed",
+        "costL": 10,
+        "description": "While this Unit is ON CREEP, increase this Unit's Speed characteristic by 2.",
+        "activation": "<Passive>",
+        "costS": 10,
+        "linkedTo": ""
+      },
+      {
+        "description": "Select another Friendly Unit Within 6\" (Line of Sight is not required). That Unit’s Supply characteristic is increased by 1 for Controlling and Contesting Mission Markers and completing objectives.",
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 10,
+        "linkedTo": "",
+        "phase": "Movement Phase",
+        "name": "Domineering Presence",
+        "costL": 10
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Talons",
+        "costL": 0,
+        "description": "RANGE: 6 | TARGET: Ground | RoA: 4 | HIT: 4+ | DMG: 2\nSURGE: Light (D3)",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-"
+      },
+      {
+        "description": "RANGE: 12 | TARGET: Flying | RoA: 4 | HIT: 4+ | DMG: 2\nSURGE: Light, Armoured (D3)",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "name": "Acid spines",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (4) 3+ effect.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "name": "Devastating Charge",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 3 | HIT: 4+ | DMG: 1\nSURGE: -",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "phase": "Combat Phase",
+        "name": "Talons",
+        "costL": 0
+      }
+    ],
+    "large": {
+      "supply": 0,
+      "cost": 0,
+      "models": 0
+    },
+    "squadProfile": [
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "modelCount": "1 - 1",
+        "supply": 1
+      },
+      {
+        "tier": 3,
+        "modelCount": "-",
+        "supply": 0
+      }
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "raptor__zergling_",
+    "tags": "Biological, Light, Ground",
+    "name": "Raptor (Zergling)",
+    "faction": "Zerg",
+    "unitType": "Elite",
+    "small": {
+      "models": 12,
+      "cost": 240,
+      "supply": 1
+    },
+    "combatRange": "1",
+    "stats": {
+      "evade": "4+",
+      "armor": "6+",
+      "hp": "1",
+      "speed": "5/9",
+      "size": "1",
+      "shield": "-"
+    },
+    "upgrades": [
+      {
+        "name": "Squadron",
+        "phase": "Any Phase",
+        "costL": 0,
+        "description": "This Unit’s Horizontal Coherency is 4\".",
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": ""
+      },
+      {
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "This Unit can move through IMPASSABLE TERRAIN of Size 4 or less and change elevation without using ACCESS POINTS.",
+        "costL": 0,
+        "name": "Raptor Strain",
+        "phase": "Any Phase"
+      },
+      {
+        "costL": 30,
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "activation": "<Passive>",
+        "costS": 20,
+        "linkedTo": "",
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends."
+      },
+      {
+        "description": "This Unit gains a +1 Modifier to all IMPACT Hit Rolls.",
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)",
+        "linkedTo": "",
+        "name": "Adrenal Overload",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Metabolic Boost",
+        "costL": 0,
+        "description": "When determining Charge Distance for this Unit, roll 2D6 instead of D6 and use the higher result to add to the Unit’s Speed characteristic.",
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)",
+        "linkedTo": ""
+      },
+      {
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Devastating Charge",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (1) 5+ effect."
+      },
+      {
+        "costL": 0,
+        "name": "Claws",
+        "phase": "Combat Phase",
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-",
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: Light (D3)"
+      },
+      {
+        "costL": 10,
+        "phase": "Combat Phase",
+        "name": "Shredding Claws",
+        "linkedTo": "Claws",
+        "costS": 10,
+        "activation": "",
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: Light, Armoured (D3)"
+      },
+      {
+        "phase": "Combat Phase",
+        "name": "Adrenal Glands",
+        "costL": 20,
+        "description": "This Unit’s Claws and Shredding Claws weapons gain PRECISION (2).",
+        "costS": 20,
+        "activation": "<Passive>",
+        "linkedTo": ""
+      }
+    ],
+    "large": {
+      "cost": 300,
+      "supply": 2,
+      "models": 18
+    },
+    "squadProfile": [
+      {
+        "tier": 1,
+        "modelCount": "1 - 6",
+        "supply": 0
+      },
+      {
+        "modelCount": "7 - 12",
+        "supply": 1,
+        "tier": 2
+      },
+      {
+        "supply": 2,
+        "modelCount": "13 - 18",
+        "tier": 3
+      }
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "raynor_s_raider__marine_",
+    "keywords": "Raynor's Raiders",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "modelCount": "-",
+        "supply": 0
+      },
+      {
+        "supply": 1,
+        "modelCount": "1 - 6",
+        "tier": 2
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ],
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Command Point)",
+        "description": "This Unit suffers NON-LETHAL DAMAGE (2). This Unit gains BUFF Speed (3). Additionally, its C-14 Rifle and all Close Combat Weapons gain PRECISION (3).",
+        "costL": 0,
+        "name": "Stimpack",
+        "phase": "Movement Phase"
+      },
+      {
+        "description": "When this Unit is nominated to deploy from Reserves, it may resolve its Stimpack ability with the CP cost reduced by 1 (to a minimum of 0).",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "name": "Raiders Roll!",
+        "phase": "Movement Phase",
+        "costL": 0
+      },
+      {
+        "name": "Rapid Reinforcements",
+        "phase": "Movement Phase",
+        "costL": 0,
+        "description": "When this Unit is nominated to deploy from Reserves, it may resolve the PLACE (10) effect from another Friendly Unit. No model may be set Within 8\" of any Enemy model. This Unit's Activation ends.",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": ""
+      },
+      {
+        "costL": 0,
+        "name": "C-14 rifle",
+        "phase": "Assault Phase",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": "",
+        "description": "RANGE: 12 | TARGET: All | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: Light (D3)"
+      },
+      {
+        "description": "When this Unit makes a Ranged Attack with a C-14 Rifle and the target is Within 8\", that weapon gains ANTI-EVADE (1).",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "name": "Slugthrower",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "description": "When this Unit makes a Ranged Attack with a C-14 Rifle and the target is Within 8\", that weapon’s S Dice is replaced by D6.",
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "name": "Grenades - Frag",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "name": "Bayonet",
+        "phase": "Combat Phase",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0
+      }
+    ],
+    "stats": {
+      "shield": "-",
+      "size": "2",
+      "speed": "4/7",
+      "hp": "2",
+      "armor": "5+",
+      "evade": "5+"
+    },
+    "unitType": "Core",
+    "faction": "Terran",
+    "name": "Raynor's Raider (Marine)",
+    "tags": "Biological, Light, Ground",
+    "small": {
+      "models": 6,
+      "cost": 230,
+      "supply": 1
+    },
+    "combatRange": "4"
+  },
+  {
+    "id": "roach",
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "phase": "Any Phase",
+        "name": "Burrow",
+        "costL": 0,
+        "description": "If this Unit is Unengaged, it gains or loses the Burrowed Status.",
+        "activation": "<Active>\n(2 Biomass)",
+        "costS": 0,
+        "linkedTo": ""
+      },
+      {
+        "description": "While this Unit has the Burrowed Status, it may perform the Move and Run actions without losing that Status. It may also move through other Units’ bases.",
+        "activation": "<Passive>",
+        "costS": 10,
+        "linkedTo": "",
+        "phase": "Any Phase",
+        "name": "Tunneling Claws",
+        "costL": 10
+      },
+      {
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends.",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 20,
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "costL": 20
+      },
+      {
+        "description": "This Unit gains BUFF SPEED (1), or BUFF SPEED (2) if the Unit is ON CREEP.",
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 20,
+        "linkedTo": "",
+        "name": "Glial Reconstitution",
+        "phase": "Movement Phase",
+        "costL": 20
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Acid Saliva",
+        "costL": 0,
+        "description": "RANGE: 8 | TARGET: Ground | RoA: 3 | HIT: 3+ | DMG: 1\nSURGE: -",
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-"
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "When this Unit becomes Activated, if it has the Burrowed Status, resolve the HEAL (2) effect.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Regeneration"
+      },
+      {
+        "name": "Hydriodic Bile",
+        "phase": "Assault Phase",
+        "costL": 10,
+        "description": "This Unit's Acid Saliva weapon gains Surge Type: Light, and S Dice: D3+1.",
+        "costS": 10,
+        "activation": "<Passive>",
+        "linkedTo": ""
+      },
+      {
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (2) 4+ effect.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "name": "Devastating Charge",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: -",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "name": "Claws",
+        "phase": "Combat Phase",
+        "costL": 0
+      }
+    ],
+    "squadProfile": [
+      {
+        "modelCount": "1 - 1",
+        "supply": 0,
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "supply": 1,
+        "modelCount": "2 - 3"
+      },
+      {
+        "modelCount": "-",
+        "supply": 0,
+        "tier": 3
+      }
+    ],
+    "keywords": "",
+    "small": {
+      "models": 3,
+      "supply": 1,
+      "cost": 170
+    },
+    "combatRange": "2",
+    "tags": "Armoured, Biological, Ground",
+    "faction": "Zerg",
+    "unitType": "Core",
+    "name": "Roach",
+    "stats": {
+      "size": "2",
+      "speed": "4/7",
+      "hp": "4",
+      "shield": "-",
+      "evade": "5+",
+      "armor": "3+"
+    }
+  },
+  {
+    "id": "roachling",
+    "large": {
+      "cost": 0,
+      "supply": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "name": "Underdeveloped Claws",
+        "phase": "Any Phase",
+        "costL": 0,
+        "description": "This Unit cannot gain Burrowed Status.",
+        "costS": 0,
+        "activation": "<Passive>",
+        "linkedTo": ""
+      },
+      {
+        "phase": "Combat Phase",
+        "name": "Claws",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: -",
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-"
+      }
+    ],
+    "keywords": "",
+    "squadProfile": [
+      {
+        "modelCount": "-",
+        "supply": 0,
+        "tier": 1
+      },
+      {
+        "supply": 0,
+        "modelCount": "1 - 3",
+        "tier": 2
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "name": "Roachling",
+    "faction": "Zerg",
+    "unitType": "Other",
+    "tags": "Biological, Light, Ground",
+    "small": {
+      "models": 3,
+      "supply": 0,
+      "cost": 0
+    },
+    "combatRange": "1",
+    "stats": {
+      "size": "1",
+      "hp": "1",
+      "speed": "4/7",
+      "shield": "-",
+      "evade": "6+",
+      "armor": "6+"
+    }
+  },
+  {
+    "id": "sentry",
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "description": "Use when a Friendly Unit Within 4\" receives a DEBUFF. Remove all DEBUFFS from it.",
+        "linkedTo": "",
+        "activation": "<Reaction>\n(1 Psionic Energy)",
+        "costS": 0,
+        "phase": "Any Phase",
+        "name": "Restoration",
+        "costL": 0
+      },
+      {
+        "costL": 0,
+        "name": "Force Field",
+        "phase": "Movement Phase",
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Set a Force Field token Within 8\" in an unoccupied space. Units of Size 2 or lower cannot move across Force Fields. Models of Size 3 or more can move over it, and it's then removed."
+      },
+      {
+        "phase": "Movement Phase",
+        "name": "Guardian Shield",
+        "costL": 0,
+        "description": "All Ranged Attacks targeting a Friendly Unit Within 4\" (Line of Sight is not required) are made with 1 fewer die in the Attack Pool.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Active>\n(1 Psionic Energy)"
+      },
+      {
+        "name": "Solid-Field Projectors",
+        "phase": "Movement Phase",
+        "costL": 20,
+        "description": "Set a Force Field token Within 8\" in an unoccupied space. Units of Size 2 or lower cannot move across Force Fields. Models of Size 3 or more can move over it, and it's then removed.",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Active>\n(1 Psionic Energy)"
+      },
+      {
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-",
+        "description": "RANGE: 8 | TARGET: All | RoA: 2 | HIT: 2+ | DMG: 1\nSURGE: -\n\nINSTANT",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Disruption Beam"
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Hallucination",
+        "costL": 30,
+        "description": "When an Enemy Unit declares a Ranged Attack against a Friendly Unit Within 4\", the targeted Friendly Unit is eligible to make an Evade Roll against that attack.",
+        "linkedTo": "",
+        "costS": 30,
+        "activation": "<Reaction>\n(0 Psionic Energy)"
+      },
+      {
+        "costL": 0,
+        "name": "Beam",
+        "phase": "Combat Phase",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 3+ | DMG: 1\nSURGE: -"
+      }
+    ],
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "1 - 1"
+      },
+      {
+        "supply": 1,
+        "modelCount": "2 - 2",
+        "tier": 2
+      },
+      {
+        "modelCount": "-",
+        "supply": 0,
+        "tier": 3
+      }
+    ],
+    "name": "Sentry",
+    "faction": "Protoss",
+    "unitType": "Support",
+    "tags": "Light, Mechanical, Psionic, Ground",
+    "combatRange": "4",
+    "small": {
+      "models": 2,
+      "cost": 130,
+      "supply": 1
+    },
+    "stats": {
+      "evade": "6+",
+      "armor": "5+",
+      "hp": "4",
+      "speed": "4/7",
+      "size": "1",
+      "shield": "2"
+    }
+  },
+  {
+    "id": "stalker",
+    "upgrades": [
+      {
+        "description": "This Unit’s Horizontal Coherency is 4\".",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "name": "Squadron",
+        "phase": "Any Phase",
+        "costL": 0
+      },
+      {
+        "costS": 20,
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "linkedTo": "",
+        "description": "This Unit gains HIDDEN Status until it performs another action.",
+        "costL": 40,
+        "name": "Path of Shadows",
+        "phase": "Any Phase"
+      },
+      {
+        "costL": 0,
+        "phase": "Movement Phase",
+        "name": "Blink",
+        "costS": 0,
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "linkedTo": "",
+        "description": "Resolve the PLACE (6) effect. Models set by this effect cannot be set up Within the Engagement Range of any Enemy Unit."
+      },
+      {
+        "description": "When this Unit attacks an Enemy Unit that has already been Activated during this Phase, its Particle Disruptors gain INSTANT for that attack.",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Passive>",
+        "phase": "Assault Phase",
+        "name": "Fury of the Nerazim",
+        "costL": 30
+      },
+      {
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Particle Disruptors",
+        "activation": "",
+        "costS": 0,
+        "linkedTo": "-",
+        "description": "RANGE: 12 | TARGET: All | RoA: 4 | HIT: 3+ | DMG: 2\nSURGE: Armoured (D3)"
+      },
+      {
+        "phase": "Combat Phase",
+        "name": "Stomp",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "linkedTo": "-",
+        "costS": 0,
+        "activation": ""
+      }
+    ],
+    "large": {
+      "models": 2,
+      "cost": 270,
+      "supply": 2
+    },
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 0,
+        "modelCount": "-"
+      },
+      {
+        "tier": 2,
+        "supply": 1,
+        "modelCount": "1 - 1"
+      },
+      {
+        "supply": 2,
+        "modelCount": "2 - 2",
+        "tier": 3
+      }
+    ],
+    "name": "Stalker",
+    "faction": "Protoss",
+    "unitType": "Elite",
+    "tags": "Armoured, Mechanical, Ground",
+    "small": {
+      "supply": 1,
+      "cost": 170,
+      "models": 1
+    },
+    "combatRange": "5",
+    "stats": {
+      "evade": "6+",
+      "armor": "4+",
+      "speed": "4/8",
+      "hp": "6",
+      "size": "3",
+      "shield": "3"
+    }
+  },
+  {
+    "id": "swarmling__zergling_",
+    "tags": "Biological, Light, Ground",
+    "name": "Swarmling (Zergling)",
+    "faction": "Zerg",
+    "unitType": "Core",
+    "small": {
+      "supply": 1,
+      "cost": 260,
+      "models": 18
+    },
+    "combatRange": "1",
+    "stats": {
+      "shield": "-",
+      "hp": "1",
+      "speed": "4/8",
+      "size": "1",
+      "armor": "6+",
+      "evade": "5+"
+    },
+    "large": {
+      "cost": 0,
+      "supply": 0,
+      "models": 0
+    },
+    "upgrades": [
+      {
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Squadron",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "This Unit’s Horizontal Coherency is 4\"."
+      },
+      {
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "costL": 20,
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends.",
+        "activation": "<Passive>",
+        "costS": 20,
+        "linkedTo": ""
+      },
+      {
+        "costL": 0,
+        "name": "Zergling Reconstitution",
+        "phase": "Movement Phase",
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Resolve the RESPAWN (2) effect, or RESPAWN (3) if the Unit is ON CREEP."
+      },
+      {
+        "linkedTo": "",
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 0,
+        "description": "When determining Charge Distance for this Unit, roll 2D6 instead of D6 and use the higher result to add to the Unit’s Speed characteristic.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Metabolic Boost"
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (1) 5+ effect.",
+        "costL": 0,
+        "name": "Devastating Charge",
+        "phase": "Assault Phase"
+      },
+      {
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 5+ | DMG: 1\nSURGE: -",
+        "costL": 0,
+        "name": "Claws",
+        "phase": "Combat Phase"
+      }
+    ],
+    "squadProfile": [
+      {
+        "tier": 1,
+        "modelCount": "1 - 6",
+        "supply": 0
+      },
+      {
+        "supply": 1,
+        "modelCount": "7 - 18",
+        "tier": 2
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "vile__roach_",
+    "large": {
+      "models": 0,
+      "supply": 0,
+      "cost": 0
+    },
+    "upgrades": [
+      {
+        "activation": "<Reaction>\n(1 Biomass)",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Use when an Enemy Unit Within 8\" of this Unit declares a Ranged Attack. Apply DEBUFF Hit (1) to each of that Unit's Ranged Weapons.",
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Debilitating Saliva"
+      },
+      {
+        "description": "If this Unit is Unengaged, it gains or loses the Burrowed Status.",
+        "costS": 0,
+        "activation": "<Active>\n(2 Biomass)",
+        "linkedTo": "",
+        "phase": "Any Phase",
+        "name": "Burrow",
+        "costL": 0
+      },
+      {
+        "activation": "<Passive>",
+        "costS": 10,
+        "linkedTo": "",
+        "description": "While this Unit has the Burrowed Status, it may perform the Move and Run actions without losing that Status. It may also move through other Units’ bases.",
+        "costL": 10,
+        "name": "Tunneling Claws",
+        "phase": "Any Phase"
+      },
+      {
+        "costL": 20,
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "costS": 20,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends."
+      },
+      {
+        "description": "This Unit gains BUFF SPEED (1), or BUFF SPEED (2) if the Unit is ON CREEP.",
+        "activation": "<Active>\n(1 Biomass)",
+        "costS": 20,
+        "linkedTo": "",
+        "name": "Glial Reconstitution",
+        "phase": "Movement Phase",
+        "costL": 20
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Acid Saliva",
+        "costL": 0,
+        "description": "RANGE: 8 | TARGET: Ground | RoA: 4 | HIT: 3+ | DMG: 1\nSURGE: -",
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-"
+      },
+      {
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "When this Unit becomes Activated, if it has the Burrowed Status, resolve the HEAL (2) effect.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Regeneration"
+      },
+      {
+        "costL": 10,
+        "name": "Hydriodic Bile",
+        "phase": "Assault Phase",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 10,
+        "description": "This Unit's Acid Saliva weapon gains Surge Type: Light, and S Dice: D3+1."
+      },
+      {
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Devastating Charge",
+        "activation": "<Passive>",
+        "costS": 0,
+        "linkedTo": "",
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (1) 4+ effect."
+      },
+      {
+        "phase": "Combat Phase",
+        "name": "Vile Claws",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: -",
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-"
+      }
+    ],
+    "squadProfile": [
+      {
+        "modelCount": "1 - 1",
+        "supply": 0,
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "modelCount": "2 - 3",
+        "supply": 1
+      },
+      {
+        "tier": 3,
+        "supply": 0,
+        "modelCount": "-"
+      }
+    ],
+    "keywords": "",
+    "combatRange": "3",
+    "small": {
+      "cost": 200,
+      "supply": 1,
+      "models": 3
+    },
+    "tags": "Armoured, Biological, Ground",
+    "unitType": "Core",
+    "faction": "Zerg",
+    "name": "Vile (Roach)",
+    "stats": {
+      "speed": "4/7",
+      "hp": "4",
+      "size": "2",
+      "shield": "-",
+      "evade": "5+",
+      "armor": "3+"
+    }
+  },
+  {
+    "id": "zealot",
+    "stats": {
+      "hp": "4",
+      "speed": "4/7",
+      "size": "2",
+      "shield": "3",
+      "evade": "5+",
+      "armor": "5+"
+    },
+    "combatRange": "1",
+    "small": {
+      "models": 3,
+      "supply": 2,
+      "cost": 160
+    },
+    "name": "Zealot",
+    "unitType": "Core",
+    "faction": "Protoss",
+    "tags": "Biological, Light, Ground",
+    "keywords": "",
+    "squadProfile": [
+      {
+        "tier": 1,
+        "supply": 1,
+        "modelCount": "1 - 1"
+      },
+      {
+        "tier": 2,
+        "modelCount": "2 - 3",
+        "supply": 2
+      },
+      {
+        "supply": 0,
+        "modelCount": "-",
+        "tier": 3
+      }
+    ],
+    "large": {
+      "models": 0,
+      "cost": 0,
+      "supply": 0
+    },
+    "upgrades": [
+      {
+        "costL": 10,
+        "phase": "Any Phase",
+        "name": "My Life for Aiur",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 10,
+        "description": "When this Unit resolves IMPACT, each eligible model generates 1 additional IMPACT die."
+      },
+      {
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "costS": 20,
+        "linkedTo": "",
+        "description": "This Unit performs a 2\" Move action. This does not count towards its action limit.",
+        "costL": 20,
+        "name": "Leg Enhancements",
+        "phase": "Movement Phase"
+      },
+      {
+        "description": "When determining Charge Distance for this Unit, roll 2D6 instead of D6 and use the higher result to add to the Unit’s Speed characteristic.",
+        "linkedTo": "",
+        "activation": "<Active>\n(1 Psionic Energy)",
+        "costS": 0,
+        "name": "Charge",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (3) 4+ effect.",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "name": "Devastating Charge",
+        "phase": "Assault Phase",
+        "costL": 0
+      },
+      {
+        "phase": "Assault Phase",
+        "name": "Zealous Round",
+        "costL": 10,
+        "description": "When this Unit is not Activated and receives Damage, the controlling player may count this Unit as Activated in this Phase (flip its Activation Marker) to reduce the Total Damage by 2.",
+        "linkedTo": "",
+        "costS": 10,
+        "activation": "<Reaction>\n(0 Psionic Energy)"
+      },
+      {
+        "name": "Psi Blades",
+        "phase": "Combat Phase",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 4 | HIT: 3+ | DMG: 1\nSURGE: Light (D3)",
+        "linkedTo": "-",
+        "activation": "",
+        "costS": 0
+      },
+      {
+        "description": "When this Unit makes a Close Combat Attack, if the target is Engaged with at least 1 other Friendly Unit, this Unit's Close Combat Weapon gains PRECISION (2).",
+        "costS": 20,
+        "activation": "<Passive>",
+        "linkedTo": "",
+        "phase": "Combat Phase",
+        "name": "We Stand as One",
+        "costL": 20
+      }
+    ]
+  },
+  {
+    "id": "zergling",
+    "stats": {
+      "shield": "-",
+      "size": "1",
+      "hp": "1",
+      "speed": "4/8",
+      "armor": "6+",
+      "evade": "4+"
+    },
+    "small": {
+      "models": 12,
+      "cost": 180,
+      "supply": 1
+    },
+    "combatRange": "1",
+    "tags": "Biological, Light, Ground",
+    "name": "Zergling",
+    "faction": "Zerg",
+    "unitType": "Core",
+    "squadProfile": [
+      {
+        "modelCount": "1 - 6",
+        "supply": 0,
+        "tier": 1
+      },
+      {
+        "tier": 2,
+        "supply": 1,
+        "modelCount": "7 - 12"
+      },
+      {
+        "supply": 2,
+        "modelCount": "13 - 18",
+        "tier": 3
+      }
+    ],
+    "keywords": "",
+    "large": {
+      "models": 18,
+      "cost": 220,
+      "supply": 2
+    },
+    "upgrades": [
+      {
+        "costL": 0,
+        "phase": "Any Phase",
+        "name": "Squadron",
+        "linkedTo": "",
+        "costS": 0,
+        "activation": "<Passive>",
+        "description": "This Unit’s Horizontal Coherency is 4\"."
+      },
+      {
+        "phase": "Movement Phase",
+        "name": "Burrow Ambush",
+        "costL": 30,
+        "description": "When this Unit is nominated to deploy from the Reserves, it may resolve the PLACE (18) effect from the controlling player's Entry Edge. No model may be set Within 10\" of any Enemy model. This Unit's Activation ends.",
+        "linkedTo": "",
+        "costS": 20,
+        "activation": "<Passive>"
+      },
+      {
+        "costS": 0,
+        "activation": "<Active>\n(1 Biomass)",
+        "linkedTo": "",
+        "description": "When determining Charge Distance for this Unit, roll 2D6 instead of D6 and use the higher result to add to the Unit’s Speed characteristic.",
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Metabolic Boost"
+      },
+      {
+        "costL": 0,
+        "phase": "Assault Phase",
+        "name": "Devastating Charge",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 0,
+        "description": "Immediately after this Unit completes a successful Charge, resolve the IMPACT (1) 5+ effect."
+      },
+      {
+        "phase": "Combat Phase",
+        "name": "Claws",
+        "costL": 0,
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: Light (D3)",
+        "costS": 0,
+        "activation": "",
+        "linkedTo": "-"
+      },
+      {
+        "activation": "",
+        "costS": 10,
+        "linkedTo": "Claws",
+        "description": "RANGE: E | TARGET: Ground | RoA: 2 | HIT: 4+ | DMG: 1\nSURGE: Light, Armoured (D3)",
+        "costL": 10,
+        "phase": "Combat Phase",
+        "name": "Shredding Claws"
+      },
+      {
+        "costL": 20,
+        "phase": "Combat Phase",
+        "name": "Adrenal Glands",
+        "linkedTo": "",
+        "activation": "<Passive>",
+        "costS": 20,
+        "description": "This Unit’s Claws and Shredding Claws weapons gain PRECISION (2)."
+      }
+    ]
+  }
+]
